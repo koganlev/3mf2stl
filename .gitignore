@@ -1,0 +1,19 @@
+# Build artifacts
+/target
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Test outputs
+*.stl
+!test_files/**/*.stl
+
+# Keep test 3MF files tracked
+*.3mf
+!test_files/**/*.3mf

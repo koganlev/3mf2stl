@@ -1,0 +1,30 @@
+[package]
+name = "threemf2stl"
+version = "0.1.0"
+edition = "2024"
+description = "Convert 3MF (3D Manufacturing Format) files to STL"
+license = "MIT"
+repository = "https://github.com/koganlev/3dmftostl"
+homepage = "https://github.com/koganlev/3dmftostl"
+readme = "README.md"
+keywords = ["3mf", "stl", "3d-printing", "converter", "mesh"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+# ZIP archive handling (.3mf is a ZIP)
+zip = "2"
+# Fast XML parsing (streaming, low-alloc)
+quick-xml = { version = "0.37", features = ["serialize"] }
+# CLI argument parsing
+clap = { version = "4", features = ["derive"] }
+# Error handling
+thiserror = "2"
+anyhow = "1"
+# Logging
+log = "0.4"
+env_logger = "0.11"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
