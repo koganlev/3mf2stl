@@ -1,0 +1,70 @@
+
+========================================
+   3MF to STL Converter - Quick Start
+========================================
+
+This tool converts .3mf files (used by 3D printing slicers like
+Bambu Studio, PrusaSlicer, Cura) into .stl files.
+
+
+WINDOWS USERS
+=============
+
+Option 1: Drag & Drop
+----------------------
+1. Find "threemf2stl.exe" in this folder
+2. Drag your .3mf file and drop it onto threemf2stl.exe
+3. The .stl file will appear next to your .3mf file
+
+
+Option 2: Double-click method
+-----------------------------
+1. Put your .3mf file in the SAME folder as threemf2stl.exe
+2. Double-click "convert.bat" (included in this folder)
+3. Type the name of your .3mf file when asked
+4. The .stl file will appear in the same folder
+
+
+Option 3: Command Prompt
+-------------------------
+1. Open the folder containing threemf2stl.exe
+2. Click the address bar, type "cmd" and press Enter
+3. Type:  threemf2stl.exe YourFile.3mf
+4. The .stl file will appear in the same folder
+
+To choose a specific output name:
+   threemf2stl.exe YourFile.3mf -o OutputName.stl
+
+
+MAC USERS
+=========
+
+1. Open Terminal (search "Terminal" in Spotlight)
+2. Drag the "threemf2stl" file into the Terminal window
+   (this types the path for you)
+3. Press Space, then drag your .3mf file into Terminal
+4. Press Enter
+5. The .stl file will appear next to your .3mf file
+
+If you get a security warning:
+   - Go to System Settings → Privacy & Security
+   - Scroll down and click "Allow Anyway" next to threemf2stl
+   - Try again
+
+
+NOTES
+=====
+- Output is binary STL by default (smaller file size)
+- For ASCII STL, add --ascii at the end of the command
+- The tool handles multi-part 3MF files automatically
+- Works with files from Bambu Studio, PrusaSlicer, Cura,
+  Fusion 360, SolidWorks, and other 3MF exporters
+
+
+TROUBLESHOOTING
+===============
+- "File not found" → Make sure the .3mf file path is correct
+- ".stl file is empty" → The .3mf may not contain mesh data
+- Windows SmartScreen warning → Click "More info" → "Run anyway"
+- Mac "unidentified developer" → See Mac security steps above
+
