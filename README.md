@@ -17,15 +17,15 @@ A fast, cross-platform CLI tool to convert [3MF](https://3mf.io) (3D Manufacturi
 
 ### Download Pre-built Binaries
 
-Download the latest release for your platform from the [Releases](https://github.com/koganlev/3dmftostl/releases) page.
+Download the latest release for your platform from the [Releases](https://github.com/koganlev/3mf2stl/releases) page.
 
 ### Build from Source
 
 Requires [Rust](https://rustup.rs/) (1.85+ / edition 2024):
 
 ```bash
-git clone https://github.com/koganlev/3dmftostl.git
-cd 3dmftostl
+git clone https://github.com/koganlev/3mf2stl.git
+cd 3mf2stl
 cargo build --release
 ```
 

@@ -5,7 +5,7 @@ Thank you for your interest in contributing! This project is open source under t
 ## Getting Started
 
 1. Fork the repository
-2. Clone your fork: `git clone https://github.com/YOUR_USERNAME/3dmftostl.git`
+2. Clone your fork: `git clone https://github.com/YOUR_USERNAME/3mf2stl.git`
 3. Create a branch: `git checkout -b my-feature`
 4. Make your changes
 5. Run tests: `cargo test`
